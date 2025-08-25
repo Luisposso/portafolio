@@ -1,0 +1,213 @@
+/* ===== BODY ===== */
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Roboto', sans-serif;
+    color: #ffffff;
+    background: #121212;
+    scroll-behavior: smooth;
+}
+
+/* ===== HEADER ===== */
+header {
+    text-align: center;
+     padding: 45vh 20px 10vh; /* más grande arriba y abajo, proporcional a la pantalla */
+}
+
+header h1 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 3rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #cccccc;
+}
+
+.social-icons {
+    margin-top: 20px;
+}
+
+.social-icons img {
+    width: 40px;
+    height: auto;
+    margin: 0 10px;
+    transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.2);
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(31, 31, 31, 0.95);
+    padding: 15px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0 20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 40px;
+}
+
+.navbar ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #00bfff;
+    background-color: rgba(0, 191, 255, 0.1);
+}
+
+/* ===== SECTIONS ===== */
+section {
+width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 18.5vh 20px 25vh; /* arriba 15% de la altura de la ventana, abajo 10% */
+    box-sizing: border-box;
+    scroll-margin-top: 100px; /* espacio para que el navbar fijo no tape el título al hacer scroll */
+}
+
+/* ===== TITULOS ===== */
+section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+section h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #00bfff;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* ===== PARRAFO ===== */
+section p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #dcdcdc;
+    text-align: justify;
+}
+
+/* ===== PROYECTOS ===== */
+.proyecto-item {
+    background: #1f1f1f;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.proyecto-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(0,191,255,0.4);
+}
+
+.proyecto-item button {
+    display: block;
+    margin: 20px auto 0;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+    background: linear-gradient(45deg, #00bfff, #007BFF);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.proyecto-item button:hover {
+    background: linear-gradient(45deg, #007BFF, #00bfff);
+    transform: scale(1.05);
+}
+
+/* ===== HABILIDADES ===== */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.skills-container img {
+    width: 150px;
+    height: auto;
+    border-radius: 15px;
+    padding: 10px;
+    background: #1f1f1f;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skills-container img:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 24px rgba(0,191,255,0.4);
+}
+
+
+/* ===== HABILIDADES ===== */
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.contact-container a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #ffffff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact-container a img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  padding: 10px;
+  background: #1f1f1f;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact-container a:hover img {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(0, 191, 255, 0.4);
+}
+
+.contact-container a span {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: #cccccc;
+  transition: color 0.3s;
+}
